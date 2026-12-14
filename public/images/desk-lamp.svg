@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Lumina LED Desk Lamp illustration">
+  <defs>
+    <linearGradient id="bg-dl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ede9fe" />
+      <stop offset="100%" stop-color="#ddd6fe" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="220" rx="16" fill="url(#bg-dl)" />
+  <ellipse cx="130" cy="168" rx="40" ry="10" fill="#1e293b" />
+  <path d="M126 164 L106 106 L168 64 L214 78" fill="none" stroke="#334155" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M190 66 L232 82 L222 96 L180 80 Z" fill="#1e293b" />
+  <polygon points="186,84 220,96 238,154 166,154" fill="#fef08a" fill-opacity="0.55" />
+</svg>

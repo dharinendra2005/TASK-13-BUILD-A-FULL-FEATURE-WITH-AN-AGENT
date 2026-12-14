@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="BaristaPro Espresso Maker illustration">
+  <defs>
+    <linearGradient id="bg-em" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fee2e2" />
+      <stop offset="100%" stop-color="#fecaca" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="220" rx="16" fill="url(#bg-em)" />
+  <rect x="96" y="46" width="128" height="128" rx="14" fill="#334155" />
+  <rect x="108" y="60" width="104" height="32" rx="6" fill="#475569" />
+  <circle cx="160" cy="76" r="10" fill="#ef4444" />
+  <rect x="136" y="92" width="48" height="16" rx="4" fill="#94a3b8" />
+  <rect x="184" y="98" width="28" height="6" rx="3" fill="#0f172a" />
+  <path d="M142 126 H178 L174 156 H146 Z" fill="#ffffff" />
+  <rect x="108" y="158" width="104" height="10" rx="3" fill="#1e293b" />
+</svg>

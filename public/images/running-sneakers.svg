@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="StrideLite Running Sneakers illustration">
+  <defs>
+    <linearGradient id="bg-sn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fce7f3" />
+      <stop offset="100%" stop-color="#fbcfe8" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="220" rx="16" fill="url(#bg-sn)" />
+  <circle cx="160" cy="112" r="68" fill="#ffffff" fill-opacity="0.55" />
+  <path d="M74 136 L112 88 L142 104 L182 88 L244 128 C252 134 252 146 240 148 L76 148 C68 148 68 140 74 136 Z" fill="#db2777" />
+  <path d="M70 146 L246 146 C246 154 240 158 230 158 L76 158 C68 158 66 152 70 146 Z" fill="#ffffff" />
+  <path d="M126 106 L160 116 M136 98 L166 106" stroke="#fbcfe8" stroke-width="4" stroke-linecap="round" />
+</svg>
